@@ -7,14 +7,14 @@ $now = date('Y-m-d H:i:s');
 
 // ================== CONFIG ==================
 $dbHost = "localhost";
-$dbUser = "gpsserver";
-$dbPass = "salmonwolf";
-$dbName = "gpsserver";
+$dbUser = "xxx";
+$dbPass = "xxx";
+$dbName = "xxx";
 
 $userId = 12143;
 
 $apiUrl = "http://silacak.menlhk.go.id/v1/postGPSData";
-$apiKey = "6281111a-9eb4-4157-b513-056b8ab70622";
+$apiKey = "API_KEY_SILACAK";
 
 $logFile = "/var/log/gps_sender.log";
 $debug   = true; // set false jika sudah production
